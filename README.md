@@ -6,7 +6,7 @@
 [![Solidity](https://img.shields.io/badge/solidity-0.8.x-363636?logo=solidity)](https://soliditylang.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-This bot watches Silo lending markets, detects positions that are insolvent or about to
+This bot watches [Silo (v2)](https://silo.finance) lending markets, detects positions that are insolvent or about to
 become insolvent, and liquidates them through a flashloan. It reads chain state from a
 local node over IPC, simulates the next block's oracle state before committing, signs
 transactions locally, and broadcasts the same signed transaction to several RPC endpoints
